@@ -7,7 +7,7 @@ import Img from '../components/Img';
 import useReveal from '../components/useReveal';
 import projectsData from '../content/projects.json';
 
-const CATEGORY_ORDER = ['metal-railings', 'gates-fencing', 'interior-stone', 'concrete-sitework'];
+const CATEGORY_ORDER = ['metal-railings', 'gates-fencing', 'interior-stone', 'concrete-sitework', 'custom-furniture'];
 
 export default function Portfolio() {
   const { lang, L, ui } = useLang();

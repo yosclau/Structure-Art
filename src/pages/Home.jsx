@@ -38,6 +38,9 @@ export default function Home() {
   const builtPhoto = projectsData.projects
     .find((p) => p.slug === 'brick-entry-railings')
     ?.images.find((i) => i.slug === 'gates-fences-022');
+  const studioPhoto = projectsData.projects
+    .find((p) => p.slug === 'custom-steel-dining-table')
+    ?.images[0];
 
   return (
     <>
@@ -104,8 +107,11 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-            {/* Foto de Studio pendiente: en produccion se oculta solo el cuadro vacio. */}
-            {SHOW_PENDING && (
+            {studioPhoto ? (
+              <div className="division-photo">
+                <Img image={studioPhoto} alt={L(studio.tagline)} sizes="(max-width: 767px) 100vw, 50vw" />
+              </div>
+            ) : SHOW_PENDING && (
               <div className="division-photo">
                 <Pending label={L(ui.divisions.photo_pending_label)} aspect="16/10" />
               </div>

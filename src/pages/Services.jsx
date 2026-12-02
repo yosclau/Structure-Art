@@ -84,21 +84,33 @@ export default function Services() {
             <h2 className="display-2">{L(studio.tagline)}</h2>
           </div>
           <div className="projects-grid">
-            {studio.services.map((s) => (
-              <div key={s.id} className="project-card reveal">
-                {/* Fotos de Studio en camino: en produccion se oculta el cuadro vacio. */}
-                {SHOW_PENDING && (
-                  <div className="card-img">
-                    <Pending label={L(ui.divisions.photo_pending_label)} aspect="4/3" />
+            {studio.services.map((s) => {
+              const cover = serviceCover(s.photo_category || s.id);
+              return (
+                <div key={s.id} className="project-card reveal">
+                  {cover ? (
+                    <div className="card-img">
+                      <Img image={cover.image} alt={L(s.name)} sizes="(max-width: 767px) 100vw, 33vw" />
+                    </div>
+                  ) : SHOW_PENDING && (
+                    <div className="card-img">
+                      <Pending label={L(ui.divisions.photo_pending_label)} aspect="4/3" />
+                    </div>
+                  )}
+                  <div className={`card-meta${cover || SHOW_PENDING ? '' : ' card-meta-solo'}`}>
+                    <h3 style={{ marginTop: 0 }}>{L(s.name)}</h3>
+                    <p style={{ fontSize: 14, color: 'var(--muted)', margin: '8px 0 12px' }}>{L(s.blurb)}</p>
+                    {cover ? (
+                      <Link to={`/${lang}/portfolio/${cover.project.slug}`} className="text-link">
+                        {L(ui.services_page.see_work)}
+                      </Link>
+                    ) : (
+                      <span className="card-cat">{L(ui.services_page.coming)}</span>
+                    )}
                   </div>
-                )}
-                <div className={`card-meta${SHOW_PENDING ? '' : ' card-meta-solo'}`}>
-                  <h3 style={{ marginTop: 0 }}>{L(s.name)}</h3>
-                  <p style={{ fontSize: 14, color: 'var(--muted)', margin: '8px 0' }}>{L(s.blurb)}</p>
-                  <span className="card-cat">{L(ui.services_page.coming)}</span>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>

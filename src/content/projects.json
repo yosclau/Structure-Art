@@ -1766,6 +1766,41 @@
           }
         }
       ]
+    },
+    {
+      "slug": "custom-steel-dining-table",
+      "category": "custom-furniture",
+      "category_label": {
+        "en": "Structure Art Studio · Custom Furniture",
+        "es": "Structure Art Studio · Muebles a medida"
+      },
+      "title": {
+        "en": "Custom Steel-Base Dining Table",
+        "es": "Mesa de comedor con base de acero"
+      },
+      "description": {
+        "en": "Architectural intersecting matte-black steel base paired with a stone slab top, custom-fabricated for a private dining room.",
+        "es": "Base arquitectónica de acero negro mate con cubierta de piedra, fabricada a la medida para comedor residencial."
+      },
+      "neighborhood": "Chicago, IL",
+      "meta": {
+        "timeline": "Custom order",
+        "materials": "Powder-coated structural steel & stone top",
+        "scope": "Custom dining table base fabrication & installation"
+      },
+      "photo_count": 1,
+      "cover": "studio-furniture-001",
+      "images": [
+        {
+          "slug": "studio-furniture-001",
+          "orientation": "landscape",
+          "srcset": {
+            "480": "/media/projects/studio-furniture/studio-furniture-001-480.webp",
+            "960": "/media/projects/studio-furniture/studio-furniture-001-960.webp",
+            "1024": "/media/projects/studio-furniture/studio-furniture-001-1024.webp"
+          }
+        }
+      ]
     }
   ]
 }

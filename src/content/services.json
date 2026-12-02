@@ -1,7 +1,6 @@
 {
   "_README": "Estructura de servicios. Agregar un servicio nuevo (ej. A/C) es agregar un objeto aqui, no tocar codigo. status 'live' se renderiza completo; status 'pending' renderiza la tarjeta con badge PENDIENTE y sin galeria.",
   "_generado": "2026-08-18",
-
   "divisions": [
     {
       "id": "built",
@@ -15,7 +14,10 @@
       "services": [
         {
           "id": "metal-railings",
-          "name": { "en": "Metal & Railings", "es": "Metal y barandales" },
+          "name": {
+            "en": "Metal & Railings",
+            "es": "Metal y barandales"
+          },
           "blurb": {
             "en": "Railings, stairs and structural steel deck systems, fabricated in-house.",
             "es": "Barandales, escaleras y sistemas estructurales de acero para decks, fabricados en taller propio."
@@ -26,7 +28,10 @@
         },
         {
           "id": "gates-fencing",
-          "name": { "en": "Gates & Fencing", "es": "Portones y cercas" },
+          "name": {
+            "en": "Gates & Fencing",
+            "es": "Portones y cercas"
+          },
           "blurb": {
             "en": "Custom gates, chain link, vinyl and privacy fencing.",
             "es": "Portones a medida, malla ciclónica, vinilo y cercas de privacidad."
@@ -37,7 +42,10 @@
         },
         {
           "id": "concrete-sitework",
-          "name": { "en": "Concrete & Site Work", "es": "Concreto y obra exterior" },
+          "name": {
+            "en": "Concrete & Site Work",
+            "es": "Concreto y obra exterior"
+          },
           "blurb": {
             "en": "Excavation, drainage and concrete foundation work.",
             "es": "Excavación, drenaje y trabajo de cimentación en concreto."
@@ -48,7 +56,10 @@
         },
         {
           "id": "kitchen-bath-stone",
-          "name": { "en": "Kitchen, Bath & Stone", "es": "Cocina, baño y piedra" },
+          "name": {
+            "en": "Kitchen, Bath & Stone",
+            "es": "Cocina, baño y piedra"
+          },
           "blurb": {
             "en": "Full kitchen and bath remodels. Slab stone and marble fabrication and install.",
             "es": "Remodelación completa de cocina y baño. Fabricación e instalación de losa de piedra y mármol."
@@ -60,7 +71,6 @@
         }
       ]
     },
-
     {
       "id": "studio",
       "name": "STRUCTURE ART STUDIO",
@@ -74,18 +84,24 @@
       "services": [
         {
           "id": "custom-furniture",
-          "name": { "en": "Custom Furniture", "es": "Muebles a medida" },
+          "name": {
+            "en": "Custom Furniture",
+            "es": "Muebles a medida"
+          },
           "blurb": {
             "en": "One-off pieces in wood and metal, built to the room.",
             "es": "Piezas únicas en madera y metal, hechas a la medida del espacio."
           },
-          "status": "pending",
-          "photo_category": null,
-          "project_count": 0
+          "status": "active",
+          "photo_category": "custom-furniture",
+          "project_count": 1
         },
         {
           "id": "restoration",
-          "name": { "en": "Restoration", "es": "Restauración" },
+          "name": {
+            "en": "Restoration",
+            "es": "Restauración"
+          },
           "blurb": {
             "en": "Bringing heirloom pieces back into daily use.",
             "es": "Devolver piezas heredadas al uso diario."
@@ -96,7 +112,10 @@
         },
         {
           "id": "interior-woodwork",
-          "name": { "en": "Interior Woodwork", "es": "Carpintería de interiores" },
+          "name": {
+            "en": "Interior Woodwork",
+            "es": "Carpintería de interiores"
+          },
           "blurb": {
             "en": "Custom doors, built-ins and architectural millwork.",
             "es": "Puertas a medida, empotrados y carpintería arquitectónica."
@@ -107,7 +126,10 @@
         },
         {
           "id": "cabinetry",
-          "name": { "en": "Cabinetry", "es": "Ebanistería" },
+          "name": {
+            "en": "Cabinetry",
+            "es": "Ebanistería"
+          },
           "blurb": {
             "en": "Cabinetry designed and fitted to the space.",
             "es": "Ebanistería diseñada y ajustada al espacio."
@@ -119,7 +141,6 @@
       ]
     }
   ],
-
   "in_progress": [
     {
       "id": "congo-desk",
@@ -131,7 +152,12 @@
         "es": "PENDIENTE — Restauración de Escritorio Heredado"
       },
       "_story_notes": "Mesa de madera del Congo, aprox. 100 años. Propiedad de la clienta, construida por su padre en 1975. Restaurada y reconvertida en escritorio. CONFIRMAR todos los datos con la clienta antes de publicar, y pedir permiso para contar la historia.",
-      "_photos_needed": ["antes", "proceso", "detalle de veta y juntas", "terminado en uso"],
+      "_photos_needed": [
+        "antes",
+        "proceso",
+        "detalle de veta y juntas",
+        "terminado en uso"
+      ],
       "images": []
     },
     {
@@ -144,12 +170,22 @@
         "es": "PENDIENTE — Puerta de Madera a Medida"
       },
       "_story_notes": "Misma clienta del escritorio. Encargo posterior. Sirve como prueba de cliente que regresa.",
-      "_photos_needed": ["proceso en taller", "instalada", "detalle de herrajes"],
+      "_photos_needed": [
+        "proceso en taller",
+        "instalada",
+        "detalle de herrajes"
+      ],
       "images": []
     }
   ],
-
   "future": [
-    { "id": "hvac", "name": { "en": "A/C & HVAC", "es": "A/C y Climatización" }, "status": "future" }
+    {
+      "id": "hvac",
+      "name": {
+        "en": "A/C & HVAC",
+        "es": "A/C y Climatización"
+      },
+      "status": "future"
+    }
   ]
 }
